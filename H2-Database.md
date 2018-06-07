@@ -25,4 +25,4 @@ When starting up, the Skills Service communicates with the Config Service which 
 * Log in as `sa` with no password
 * Leave the other fields alone, and Connect
 * From the H2 console, you can see the tables created using `schema.sql` with values from `data.sql`
-* You can then use Postman to make mock requests to see if your database updates.
+* Use Postman to make mock requests to verify if the database is manipulated.
