@@ -1,7 +1,7 @@
 ## What is H2?
 H2 is an open-source light-weight Relational Database Management System that can be embedded in Java applications. It can be configured to run as an in-memory database so that data will not persist on the disk.
 
-## How is it used with the Question Service?
+## How is it used with the Skills Service?
 To integrate an H2 database with the application the following dependencies were added to the pom.xml:  
 `<!-- Hibernate -->`  
 `<dependency>`  
